@@ -1,0 +1,143 @@
+{
+ "width": 44,
+ "height": 30,
+ "tiles": {
+  ".": "grass",
+  "=": "road",
+  "~": "water",
+  "#": "bridge",
+  "B": "wall",
+  "T": "tree",
+  "D": "door"
+ },
+ "rows": [
+  ".T............T.........~~.............T....",
+  "........................~~.T...T............",
+  ".........T..............~~............T...T.",
+  "..BBBBBB.....BBBBBBBB...~~.BBBBBB...........",
+  "T.BBBBBB..==.BBBBBBBB...~~.BBBBBB.==.BBBBBB.",
+  "..BBBBBB..==.BBBBBBBB.T.~~.BBBBBB.==.BBBBBB.",
+  "..BBBBBB..==.BBBBBBBB...~~.BBBBBB.==.BBBBBB.",
+  "..BBBDBB..==.BBBBDBBB...~~.BBBBBB.==.BBBBBB.",
+  "....==============......~~.BBBDBB.==.BBBDBB.",
+  "..........==............~~....===========...",
+  "..BBBBBB..==.BBBB.BBBBB.~~..BBBBB.==........",
+  "..BBBBBB..==.BBBB.BBBBB.~~..BBBBB.==.BBB..T.",
+  "..BBBBBB..==.BBBB.BBBBB.~~..BBBBB.==.BBB....",
+  "..BBBDBB..==.BBDB.BBDBB.~~..BBDBB.==.BDB....",
+  ".=======================##=================.",
+  ".=======================##=================.",
+  "..........==............~~........==........",
+  "..T..TT...==............~~........==........",
+  "T..TT.T...==.....TTT....~~.....T..==.BBBBBB.",
+  "..........=======TTT.TT.~~........==.BBBBBB.",
+  "..BBBBBBB.==.....TTT....~~..~~~~..==.BBBBBB.",
+  "..BBBBBBB.==............~~..~~~~..==.BBBBBB.",
+  "..BBBBBBB.==.BBBBBB.....~~..~~~~..==.BBBBBB.",
+  "..BBBBBBB.==.BBBBBB..TT.~~..~~~~..==.BBBDBB.",
+  "..BBBDBBB.==.BBBBBB.....~~........=======...",
+  ".....=======.BBBDBB.....~~........==.......T",
+  "..........=======.......~~.....T............",
+  "....T...................~~.T.............T..",
+  ".................T......~~.................T",
+  "...T....................~~........T..T......"
+ ],
+ "places": [
+  {
+   "id": 1,
+   "name": "Hostel",
+   "door": [
+    5,
+    7
+   ]
+  },
+  {
+   "id": 2,
+   "name": "Polytechnic and canteen",
+   "door": [
+    17,
+    7
+   ]
+  },
+  {
+   "id": 3,
+   "name": "Sitara Sweets",
+   "door": [
+    5,
+    13
+   ]
+  },
+  {
+   "id": 4,
+   "name": "Pyare Pets",
+   "door": [
+    15,
+    13
+   ]
+  },
+  {
+   "id": 5,
+   "name": "Bazaar",
+   "door": [
+    20,
+    13
+   ]
+  },
+  {
+   "id": 6,
+   "name": "Home and Baba's cycle shop",
+   "door": [
+    5,
+    24
+   ]
+  },
+  {
+   "id": 7,
+   "name": "Bus stand",
+   "door": [
+    16,
+    25
+   ]
+  },
+  {
+   "id": 8,
+   "name": "Nirmaan Works",
+   "door": [
+    30,
+    8
+   ]
+  },
+  {
+   "id": 9,
+   "name": "Pillai uncle's house",
+   "door": [
+    40,
+    8
+   ]
+  },
+  {
+   "id": 10,
+   "name": "Rocky Fashion",
+   "door": [
+    30,
+    13
+   ]
+  },
+  {
+   "id": 11,
+   "name": "Ice cream booth",
+   "door": [
+    38,
+    13
+   ]
+  },
+  {
+   "id": 12,
+   "name": "Government hospital",
+   "door": [
+    40,
+    23
+   ]
+  }
+ ]
+}

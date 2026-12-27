@@ -1,0 +1,10 @@
+{
+  // How the game goes online. Nothing here is secret.
+  "name": "phulera-chai",
+  "main": "server/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "d1_databases": [{ "binding": "DB", "database_name": "sitarapur-chai", "database_id": "ebed1b6e-1018-47bb-a6a3-86b2700dd9a5", "migrations_dir": "server/migrations" }],
+  // Many phones share one address in India, so this is generous.
+  "ratelimits": [{ "name": "LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } }]
+}
