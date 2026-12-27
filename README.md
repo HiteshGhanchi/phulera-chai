@@ -1,8 +1,17 @@
 # Phulera Chai
 
+![Phulera Chai. One tapri. ₹60. Full revenge.](public/cover.jpg)
+
 You had the best café in the city. Your rich partner Dhanraj cheated you out of it. Now you have one rented room, an old tapri and ₹60. Make chai through your own eyes, eat, grow from a tapri to your own company, then buy his company and throw him out. The faster you do it, the higher you stand on the board.
 
 **Status:** a silly game made for fun, to see what can be made in a browser. Playable [right here](https://phulera-chai.hiteshghanchi87.workers.dev).
+
+| | |
+|---|---|
+| ![Narendra at his tapri under the big tree](photos/town.jpg) | ![Making chai at the counter, with a customer waiting](photos/counter.jpg) |
+| Your tapri in Phulera | Behind the counter |
+| ![Dhanraj laughing from his car](photos/story.jpg) | ![The street outside the city station](photos/city.jpg) |
+| Dhanraj, who cheated you | The big city |
 
 ## Play it
 
@@ -83,3 +92,7 @@ To take a rude name off the board once it is online: `npx wrangler d1 execute DB
 To sculpt again: `blender -b -P design/tapri.py -- src/assets/things.glb "" cup,pot,stove` (the full list of parts is at the top of the script).
 
 **Easy to change:** the hero’s name is `HERO` in `src/game/rules.ts`, the steps from tapri to company are `STAGES` and snacks are `DISHES` in the same file, Dhanraj’s price is `CAFE` in `life.ts`, special customers and their lines are `GUESTS` in `cast.ts`, phone messages are `MAIL` in `src/game/social.ts`.
+
+## License
+
+[MIT](LICENSE). Do what you like with it.
